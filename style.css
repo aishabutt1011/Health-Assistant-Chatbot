@@ -1,0 +1,136 @@
+/* Custom Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;600&display=swap");
+
+:root {
+  /* Cafe Color Palette */
+  --color-primary: #8b4513; /* Saddle Brown - Deep Coffee */
+  --color-secondary: #f4a261; /* Sandy Brown - Warm Accent */
+  --color-background-light: #f7f3f0; /* Off-White/Cream */
+  --color-card-bg: #eedbcd; /* Light Tan/Biscuit Color (was #eedbcd) */
+  --color-text: #2c2c2c;
+  --font-family-title: "Playfair Display", serif;
+  --font-family-body: "Inter", sans-serif;
+}
+
+body {
+  font-family: var(--font-family-body);
+  background-color: var(--color-background-light); /* Creamy Background */
+  color: var(--color-text);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh; /* Use min-height for better centering */
+  display: flex; /* Flexbox for centering */
+  justify-content: center;
+  align-items: center;
+}
+
+.wrap {
+  text-align: center;
+  padding: 20px;
+}
+
+/* Logo Styling */
+img {
+  height: auto;
+  width: 80px; /* Increased size for better visibility */
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+/* Title Styling */
+h1 {
+  font-family: var(--font-family-title);
+  color: var(--color-primary);
+  font-size: 2.5em; /* Adjusted size */
+  margin-top: 0;
+  margin-bottom: 20px;
+  /* Removed text shadow for a cleaner look */
+}
+
+/* Form Container Styling */
+.container {
+  margin-top: 10px;
+  max-width: 400px;
+  padding: 30px; /* Increased padding */
+  background-color: var(--color-card-bg); /* Light Tan/Biscuit */
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); /* Softer shadow */
+  text-align: left;
+}
+
+/* Input Group Styling */
+.input-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+.input-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600; /* Bolder label */
+  font-family: var(--font-family-body);
+  color: var(--color-text);
+}
+.input-group input {
+  height: 45px; /* Slightly taller input */
+  width: 100%; /* Use 100% instead of fixed 400px for responsiveness */
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+.input-group input:focus {
+  border-color: var(--color-secondary); /* Highlight focus */
+  outline: none;
+}
+
+input::placeholder {
+  font-size: 15px;
+  color: #a8a8a8;
+  font-style: normal; /* Removed italic */
+}
+
+/* Remember/Forgot Styling */
+.remember-forgot-container {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  margin-bottom: 25px; 
+  font-size: 0.9em;
+}
+
+/* Button Styling */
+button {
+  display: block;
+  width: 100%;
+  padding: 12px; /* Increased padding */
+  background-color: var(--color-primary); /* Deep Coffee Color */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px; /* Larger font */
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: background-color 0.3s, transform 0.2s;
+}
+button:hover {
+  background-color: #703308; /* Darker Coffee on hover */
+  transform: translateY(-1px);
+}
+
+/* Link Styling */
+a {
+  color: var(--color-primary); /* Use Primary Color for links */
+  text-decoration: none;
+  font-weight: 600;
+}
+a:hover {
+  text-decoration: underline;
+  color: var(--color-secondary); /* Warm Accent on hover */
+}
+p {
+    margin-top: 20px;
+    text-align: center;
+}
